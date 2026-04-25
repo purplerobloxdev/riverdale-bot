@@ -1,0 +1,17 @@
+{
+  "name": "riverdale-bot",
+  "version": "1.0.0",
+  "description": "Discord bot with direct messaging capabilities",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js",
+    "dev": "node bot.js"
+  },
+  "keywords": ["discord", "bot", "discord.js"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "discord.js": "^14.26.3",
+    "dotenv": "^17.4.2"
+  }
+}

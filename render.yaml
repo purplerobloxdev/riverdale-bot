@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: riverdale-bot
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: node bot.js
+    envVars:
+      - key: DISCORD_TOKEN
+        sync: false
+      - key: LOGS_CHANNEL_ID
+        sync: false
